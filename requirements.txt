@@ -1,0 +1,6 @@
+daft==0.7.2
+pylance==2.0.0
+pyarrow>=22.0.0
+pandas>=3.0.0
+faker>=40.0.0
+pytest>=9.0.0
